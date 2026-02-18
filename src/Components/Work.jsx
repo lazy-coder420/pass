@@ -9,9 +9,9 @@ import mot from '../assets/mot.png'
 const Work = () => {
   return (
     <>
-    <div className='px-73.75'>
+    <div className='pl-125'>
         <h6 className='text-3 text-[#8750F7] font-semibold uppercase'>My Recent Work</h6>
-      <div className='flex gap-[722px] items-center mb-15'>
+      <div className='flex  items-center mb-15'>
         <h2 className='text-[45px] font-semibold text-white w-[509px] mt-6.5 uppercase'>My Mastering Video Editing Skills</h2>
         <div className='flex gap-4'>
         <img src={left} alt="" />
